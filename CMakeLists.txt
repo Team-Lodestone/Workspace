@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.30)
-project(ProjectLodestone)
+project("Project Lodestone")
 
 add_subdirectory(TFW)
 add_subdirectory(libBIO)
@@ -8,3 +8,4 @@ add_subdirectory(libnbtplusplus)
 add_subdirectory(JavaObjectStreams)
 add_subdirectory(libLodestone)
 add_subdirectory(Lodestone.App)
+add_subdirectory(Lodestone.CLI)
